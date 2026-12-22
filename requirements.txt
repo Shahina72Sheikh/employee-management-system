@@ -1,0 +1,7 @@
+Django==5.2.20
+djangorestframework
+django-cors-headers
+mysqlclient
+gunicorn
+whitenoise
+python-dotenv
